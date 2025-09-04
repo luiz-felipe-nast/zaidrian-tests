@@ -1,0 +1,8 @@
+services:
+  service01:
+    build: .
+    volumes:
+      - ./apkovl:/app/apkovl
+      - ./run.sh:/app/run.sh
+      - ./out:/app/out
+
