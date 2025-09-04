@@ -1,0 +1,9 @@
+Título do Projeto: Zaidrian
+
+Integrantes do Grupo: Luiz Felipe Nast, João Anacleto, Igor Santos, Thiago Giesel
+
+Problema que será resolvido: Criar uma distribuição Linux personalizada (baseada em Alpine) para rodar um arquivo init customizado, funcionando como cérebro de um sistema operacional dedicado a um assistente chamado Zaidrian
+
+Fonte dos dados (link ou descrição): Não há link externo, os dados e scripts estão no próprio repositório/projeto (Dockerfile, docker-compose, scripts e estrutura do apkovl)
+
+Etapa atual do projeto: Estruturação inicial e configuração do ambiente (containers Docker, scripts e imagem ISO personalizada) 
